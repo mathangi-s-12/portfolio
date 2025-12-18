@@ -26,10 +26,10 @@ const AboutSection = () => {
   return (
     <div
       id="about"
-      className="bg-bg mt-[68px] py-[4rem] px-[8rem] flex flex-col h-fit"
+      className="bg-bg mt-[68px] py-[4rem] px-[2rem] flex flex-col h-fit xl:px-[4rem] xl:px-[8rem] lg:px-[6rem] md:px-[3rem] md:py-[2rem]"
     >
-      <div className="flex items-center justify-between text-text">
-        <div className="left flex flex-col gap-4 h-fit">
+      <div className="flex flex-col-reverse items-center justify-between text-text md:flex-row">
+        <div className="left flex flex-col items-center gap-4 h-fit text-center md:items-start md:text-left">
           <h1 className="text-5xl font-bold text-card-bg-1">
             {aboutData.title}
           </h1>
@@ -66,7 +66,7 @@ const AboutSection = () => {
             })}
           </div>
         </div>
-        <div className="right">
+        <div className="right mb-[2rem] md:mb-0">
           <ThemeSwitch />
         </div>
       </div>
