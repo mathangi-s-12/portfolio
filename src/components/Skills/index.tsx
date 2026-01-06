@@ -62,7 +62,7 @@ const Skills = () => {
   return (
     <div
       id="skills"
-      className="h-fit w-full bg-bg py-[4rem] px-[8rem] flex flex-col text-text"
+      className="py-[4rem] px-[2rem] h-fit w-full bg-bg flex flex-col text-text xl:px-[4rem] xl:px-[8rem] lg:px-[6rem] md:px-[3rem] md:py-[2rem]"
     >
       <h1 className="text-2xl font-bold text-card-bg-1 mb-[4rem]">
         Skill tree progress: Frontend maxed, Backend leveling up
@@ -81,14 +81,14 @@ const Skills = () => {
           Beginner
         </span>
       </div>
-      <div className="grid grid-cols-2 gap-[4rem]">
+      <div className="grid grid-rows-3 gap-[2rem] lg:grid-cols-2 lg:gap-[4rem]">
         <div className="w-full">
           <SkillChart title="Frontend Skills" data={frontendDataPoints} />
         </div>
         <div className="w-full">
           <SkillChart title="Backend Skills" data={backendDataPoints} />
         </div>
-        <div className="col-span-2 justify-self-center">
+        <div className="w-full lg:col-span-2 lg:justify-self-center">
           <SkillChart title="Other Skills" data={otherDataPoints} />
         </div>
       </div>
